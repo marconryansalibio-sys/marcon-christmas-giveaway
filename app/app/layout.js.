@@ -1,0 +1,14 @@
+export const metadata = {
+  title: "Marcon's Christmas Cash Giveaway 2026",
+  description: "A special Christmas cash gift from Marcon!",
+};
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en">
+      <body style={{ margin: 0 }}>
+        {children}
+      </body>
+    </html>
+  );
+}
